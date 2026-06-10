@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink-primary: #D964AF;
+  --color-pink-accent: #DB579A;
+  --color-pink-dark: #9E3A7E;
+  --color-pink-darker: #6B1F51;
+  --color-pink-darkest: #4A1438;
+  --color-pink-light: #F9E8F5;
+  --color-pink-lighter: #FDF4FB;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
